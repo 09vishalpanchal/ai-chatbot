@@ -1,0 +1,111 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Chatbox container */
+#chatbox {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 340px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  background: #f9fafb;
+}
+
+/* Header */
+#chatbox::before {
+  content: "AI Chatbot 🤖";
+  display: block;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  font-weight: bold;
+  padding: 12px;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Messages area */
+#messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #fff;
+}
+
+/* Message bubbles */
+.message {
+  max-width: 75%;
+  padding: 10px 14px;
+  margin: 8px 0;
+  border-radius: 16px;
+  line-height: 1.4;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+/* User messages (Right) */
+.user {
+  margin-left: auto;
+  background: #4facfe;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+/* Bot messages (Left) */
+.bot {
+  margin-right: auto;
+  background: #e5e7eb;
+  color: #111827;
+  border-bottom-left-radius: 4px;
+}
+
+/* Input area */
+#inputForm {
+  display: flex;
+  padding: 10px;
+  background: #f3f4f6;
+  border-top: 1px solid #ddd;
+}
+
+#inputForm input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  font-size: 14px;
+}
+
+#inputForm button {
+  margin-left: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 50%;
+  background: #4facfe;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#inputForm button:hover {
+  background: #00c6ff;
+}
+
+/* Scrollbar styling */
+#messages::-webkit-scrollbar {
+  width: 6px;
+}
+#messages::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
